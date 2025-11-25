@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>A vida de Isadora — Comidas Italianas</title>
+<style>
+  :root{
+    --purple-dark:#4b2366;
+    --purple:#7b4aa2;
+    --purple-light:#cdb2e8;
+    --bg:linear-gradient(135deg,#f6effa 0%, #efe7fb 100%);
+    --card-bg: rgba(255,255,255,0.85);
+    --glass: rgba(255,255,255,0.06);
+  }
+  *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+  body{margin:0;background:var(--bg);color:#222;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:40px;}
+  .container{width:100%;max-width:1100px;position:relative;}
+  header{
+    position:fixed;left:24px;top:18px;display:flex;flex-direction:column;gap:12px;z-index:30;
+  }
+  .title{font-weight:700;color:var(--purple-dark);font-size:20px;letter-spacing:0.4px;}
+  nav{background:var(--card-bg);backdrop-filter:blur(6px);border-radius:10px;padding:8px;box-shadow:0 6px 20px rgba(75,35,102,0.12);}
+  nav a{display:block;padding:8px 12px;color:var(--purple-dark);text-decoration:none;font-weight:600;border-radius:8px;margin:4px 0;}
+  nav a:hover{background:var(--purple-light);}
+  main{margin-top:26px;padding:36px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));box-shadow:0 10px 40px rgba(123,74,162,0.08);}
+  h1{color:var(--purple-dark);margin:0 0 16px 0;}
+  .intro{max-width:820px;line-height:1.6;color:#333}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px;}
+  .card{background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(75,35,102,0.06)}
+  .dish-title{color:var(--purple);font-weight:700;margin-bottom:8px;}
+  footer{margin-top:28px;color:#5c4a6e;font-size:14px;}
+  @media(max-width:720px){
+    header{position:static;display:flex;flex-direction:row;align-items:center;gap:16px;padding-bottom:12px;}
+    nav a{display:inline-block;margin:0 6px;}
+    body{padding:18px;}
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">A vida de Isadora</div>
+      <nav>
+        <a href="index.html">Comidas</a>
+        <a href="jogos.html">Jogos</a>
+        <a href="viagens.html">Viagens</a>
+        <a href="filmes.html">Filmes</a>
+        <a href="estudos.html">Estudos</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Comidas italianas — a favorita da Isadora</h1>
+      <p class="intro">
+        Isadora ama a culinária italiana: equilíbrio entre ingredientes simples e técnicas que transformam sabores. A seguir você encontra os pratos principais detalhados — cada um com o que o torna especial, como é preparado e por que ela gosta tanto.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="dish-title">Massa (Pasta) — Spaghetti al Pomodoro & Tagliatelle</div>
+          <p>
+            A base da culinária italiana: massa fresca ou seca cozida al dente. O molho Pomodoro (tomate, azeite, alho, manjericão) é simples mas exige tomates maduros. Tagliatelle combina com molhos mais gordurosos (ragu, funghi), prendendo melhor o molho graças à sua largura. Isadora valoriza a textura al dente e o frescor das ervas.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="dish-title">Pizza — massa fina, borda levemente crocante</div>
+          <p>
+            Pizza tradicional italiana foca massa de longa fermentação (24–72h), mozzarella de boa qualidade, molho de tomate simples e ingredientes frescos. Os sabores aparecem com menos gordura, confiando na qualidade. Isadora prefere sabores clássicos (margherita, calabresa) e aprecia quando a massa tem leve crosta crocante e centro macio.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="dish-title">Risotto — cremoso e cheio de técnica</div>
+          <p>
+            Arroz arborio ou carnaroli cozido lentamente adicionando caldo quente aos poucos, mexendo sempre até liberar amido e virar cremoso. Pode ser de cogumelos, frutos do mar ou parmesão. O segredo é a textura: deve ficar al dente mas a consistência é quase um molho. É um prato que Isadora ama por sua sofisticação e conforto.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="dish-title">Lasanha — camadas e confort food</div>
+          <p>
+            Camadas de massa, ragu (carne moída, tomate, vinho), molho béchamel e muito queijo. A lasanha é robusta, perfeita para dividir. Isadora adora a combinação de texturas: cremoso, suculento e gratinado por cima.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="dish-title">Antipasti — bruschetta & carpaccio</div>
+          <p>
+            Pequenas entradas que destacam ingredientes puros: bruschetta com tomate, alho e manjericão; carpaccio de carne fina com parmesão e rúcula. São ótimas para abrir o apetite e celebrar o frescor — por isso sempre presentes nas refeições favoritas dela.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="dish-title">Sobremesa — Tiramisu</div>
+          <p>
+            Camadas de biscoito embebido em café, creme de mascarpone e cacau polvilhado. É doce na medida certa, com amargor do café que equilibra. Isadora adora a textura cremosa e o aroma do café — perfeito para terminar uma refeição italiana.
+          </p>
+        </div>
+      </div>
+
+      <footer>
+        Dica: para uma experiência autêntica, Isadora recomenda ingredientes simples e de qualidade — bons tomates, azeite extra-virgem e queijo fresco.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
+
