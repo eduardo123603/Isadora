@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>A vida de Isadora — Filmes</title>
+<style>
+  :root{
+    --purple-dark:#3a1f47;
+    --purple:#7c4fa3;
+    --bg:linear-gradient(180deg,#fbf8fd,#f2ecfb);
+  }
+
+  *{
+    box-sizing:border-box;
+    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  }
+
+  body{
+    margin:0;
+    padding:36px;
+    background:var(--bg);
+    display:flex;
+    justify-content:center;
+  }
+
+  .wrap{
+    max-width:980px;
+    width:100%;
+  }
+
+  /* ===== MENU À ESQUERDA ===== */
+  header{
+    position:fixed;
+    left:24px;   /* << Garantido como lado esquerdo */
+    top:18px;
+    text-align:left;
+  }
+
+  .title{
+    font-weight:700;
+    color:var(--purple-dark);
+  }
+
+  nav{
+    margin-top:8px;
+    background:rgba(255,255,255,0.9);
+    padding:8px;
+    border-radius:10px;
+  }
+
+  nav a{
+    display:block;
+    padding:6px 10px;
+    text-decoration:none;
+    color:var(--purple-dark);
+    font-weight:600;
+    margin-bottom:6px;
+    border-radius:8px;
+  }
+
+  nav a:hover{
+    background:rgba(124,79,163,0.08);
+  }
+
+  /* ============================ */
+
+  main{
+    margin-top:24px;
+    padding:30px;
+    border-radius:12px;
+    background:white;
+    box-shadow:0 10px 30px rgba(124,79,163,0.06);
+  }
+
+  h1{
+    color:var(--purple-dark);
+    margin-top:0;
+  }
+
+  .section{
+    margin-bottom:16px;
+    color:#333;
+    line-height:1.7;
+  }
+
+  .why{
+    background:linear-gradient(90deg,rgba(124,79,163,0.04),transparent);
+    padding:12px;
+    border-radius:10px;
+  }
+
+  /* ===== RESPONSIVO ===== */
+  @media(max-width:720px){
+    header{
+      position:static;
+      display:flex;
+      gap:18px;
+      align-items:center;
+      text-align:left;
+    }
+
+    nav a{
+      display:inline-block;
+      margin-right:8px;
+      margin-bottom:0;
+    }
+  }
+</style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">A vida de Isadora</div>
+      <nav>
+        <a href="index.html">Comidas</a>
+        <a href="jogos.html">Jogos</a>
+        <a href="viagens.html">Viagens</a>
+        <a href="filmes.html">Filmes</a>
+        <a href="estudos.html">Estudos</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Filmes — terror e o favorito "Sobrenatural"</h1>
+
+      <div class="section">
+        <p class="why"><strong>Filme favorito: "Sobrenatural"</strong></p>
+        <p>
+          "Sobrenatural" costuma misturar suspense, elementos paranormais e atmosfera intensa…
+        </p>
+      </div>
+
+      <div class="section">
+        <p class="why"><strong>Por que alguém gosta do gênero terror?</strong></p>
+        <ul>
+          <li><strong>Adrenalina controlada</strong></li>
+          <li><strong>Catarsis emocional</strong></li>
+          <li><strong>Apreciação técnica</strong></li>
+          <li><strong>Exploração do desconhecido</strong></li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <p class="why"><strong>Por que "Sobrenatural" pode agradar a Isadora</strong></p>
+        <p>
+          Atmosfera tensa, sustos bem feitos e mistério crescente…
+        </p>
+      </div>
+
+      <footer style="color:#6b4f80;margin-top:18px;">
+        Dica: posso recomendar filmes do mesmo estilo se quiser!
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>A vida de Isadora — Estudos</title>
+
+<style>
+:root{
+  --purple-dark:#3d1f46;
+  --purple:#7949a1;
+  --bg:linear-gradient(180deg,#fbf7fe,#f0eaf9);
+}
+
+*{
+  box-sizing:border-box;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+body{
+  margin:0;
+  padding:36px;
+  background:var(--bg);
+  display:flex;
+  justify-content:center;
+}
+
+.wrap{
+  max-width:1000px;
+  width:100%;
+}
+
+/* ====== MENU À DIREITA ====== */
+header{
+  position:fixed;
+  right:24px;   /* << Aqui mudou */
+  top:18px;
+  text-align:right;
+}
+
+.title{
+  font-weight:700;
+  color:var(--purple-dark);
+}
+
+nav{
+  margin-top:8px;
+  background:rgba(255,255,255,0.9);
+  padding:8px;
+  border-radius:10px;
+}
+
+nav a{
+  display:block;
+  padding:6px 10px;
+  text-decoration:none;
+  color:var(--purple-dark);
+  font-weight:600;
+  margin-bottom:6px;
+  border-radius:8px;
+}
+
+/* =================================== */
+
+main{
+  margin-top:24px;
+  padding:30px;
+  border-radius:12px;
+  background:white;
+  box-shadow:0 10px 30px rgba(121,73,161,0.06);
+}
+
+h1{
+  color:var(--purple-dark);
+  margin-top:0;
+}
+
+.section{
+  margin-bottom:16px;
+  color:#333;
+  line-height:1.7;
+}
+
+.box{
+  background:linear-gradient(90deg,rgba(121,73,161,0.04),transparent);
+  padding:12px;
+  border-radius:10px;
+}
+
+/* ==== RESPONSIVO ==== */
+@media(max-width:720px){
+  header{
+    position:static;
+    display:flex;
+    gap:18px;
+    align-items:center;
+    justify-content:flex-end; /* Alinha à direita no mobile */
+  }
+
+  nav a{
+    display:inline-block;
+    margin-right:8px;
+  }
+
+  nav{
+    text-align:right;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="title">A vida de Isadora</div>
+  <nav>
+    <a href="index.html">Comidas</a>
+    <a href="jogos.html">Jogos</a>
+    <a href="viagens.html">Viagens</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="estudos.html">Estudos</a>
+    <a href="sobre.html">Sobre</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Estudos — Psicopedagogia & Neurociência</h1>
+
+  <div class="section">
+    <div class="box"><strong>Psicopedagogia — o quê e como funciona</strong></div>
+    <p> Psicopedagogia é uma área interdisciplinar que une conhecimentos de psicologia e pedagogia para compreender e intervir em dificuldades de aprendizagem. </p>
+    <p> Atuação prática: diagnóstico das dificuldades, intervenções, orientação à família e escola e estratégias pedagógicas adaptadas. </p>
+  </div>
+
+  <div class="section">
+    <div class="box"><strong>Neurociência — o quê e como funciona</strong></div>
+    <p> Neurociência estuda o sistema nervoso e como processos cerebrais influenciam pensamento, emoção e comportamento. </p>
+  </div>
+
+  <div class="section">
+    <div class="box"><strong>Intersecção — por que estudar as duas áreas</strong></div>
+    <p> Psicopedagogia e neurociência se complementam, unindo prática educacional com bases biológicas do aprendizado. </p>
+  </div>
+
+  <footer style="color:#6b4f80;margin-top:18px;">
+    Se quiser, posso montar um plano de estudos resumido para Psicopedagogia + Neurociência.
+  </footer>
+</main>
+
+</div>
+</body>
+</html>
